@@ -1,0 +1,5 @@
+# Local database (the app creates it on first run)
+packages/web/data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
